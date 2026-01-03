@@ -1,16 +1,24 @@
-# React + Vite
+# 💸 Patika Fun - Spend Bill Gates' Money
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bu proje, **Patika.dev Full-Stack Web Development Bootcamp**'i kapsamında, React.js temellerini ve **State Yönetimi (useState)** konusunu pekiştirmek amacıyla geliştirilmiştir.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## 🚀 Özellikler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Devasa Bakiye:** Başlangıçta harcamanız için size **$100,000,000,000** (100 Milyar Dolar) verilir.
+- **Akıllı Butonlar:**
+  - Bakiye yetersizse "Buy" (Satın Al) butonu pasifleşir.
+  - Ürün hiç alınmamışsa "Sell" (Sat) butonu pasifleşir.
+- **Anlık Fatura (Receipt):** Sayfanın en altında, satın aldığınız ürünlerin listesini, adetlerini ve toplam tutarını gösteren dinamik bir fiş/fatura alanı bulunur.
+- **Özel Tasarım:** Orijinalinden farklı olarak modern, "Dark Mode" (Koyu Tema) ve özel renk paleti kullanılmıştır.
+- **Responsive:** CSS Grid yapısı ile mobil ve masaüstü uyumludur.
 
-## Expanding the ESLint configuration
+## 🛠️ Kullanılan Teknolojiler
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React.js** (Vite Build Tool)
+- **React Hooks** (`useState` - Durum Yönetimi için)
+- **CSS3** (Flexbox & Grid Layout)
+
+
+
